@@ -2,6 +2,11 @@ function renderVideos(list){
     let grid = document.getElementById("video-grid");
     grid.innerHTML = "";
 
+    if(list.length === 0){
+        grid.innerHTML = "<p>no videos found</p>";
+        return;
+    }
+
     for(let video of list){
         let card = document.createElement("div");
         card.className = "video-card";
